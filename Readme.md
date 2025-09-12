@@ -101,7 +101,3 @@ Once the features have been explored and analyzed, the next step would involve a
 
 The Accuracy is: 74.68%
 
-## YouTube Explanation Link:
-
-
-For a detailed walkthrough of this project, including feature exploration, model implementation, and accuracy evaluation, you can watch the full YouTube video [here](https://www.youtube.com/watch?v=27svmiPkbeY&t=72s). The video provides an in-depth guide to each step of the analysis and predictive modeling.
